@@ -1,0 +1,314 @@
+[
+    {
+        "transactionId": "TXN001",
+        "customerId": "CUST001",
+        "amount": 75.50,
+        "date": "2025-06-15"
+    },
+    {
+        "transactionId": "TXN002",
+        "customerId": "CUST001",
+        "amount": 125.00,
+        "date": "2025-07-22"
+    },
+    {
+        "transactionId": "TXN003",
+        "customerId": "CUST001",
+        "amount": 45.75,
+        "date": "2025-08-10"
+    },
+    {
+        "transactionId": "TXN061",
+        "customerId": "CUST001",
+        "amount": 320.75,
+        "date": "2025-05-10"
+    },
+    {
+        "transactionId": "TXN071",
+        "customerId": "CUST001",
+        "amount": 89.25,
+        "date": "2025-06-01"
+    },
+    {
+        "transactionId": "TXN072",
+        "customerId": "CUST001",
+        "amount": 156.80,
+        "date": "2025-06-05"
+    },
+    {
+        "transactionId": "TXN073",
+        "customerId": "CUST001",
+        "amount": 67.40,
+        "date": "2025-06-10"
+    },
+    {
+        "transactionId": "TXN074",
+        "customerId": "CUST001",
+        "amount": 234.90,
+        "date": "2025-06-20"
+    },
+    {
+        "transactionId": "TXN075",
+        "customerId": "CUST001",
+        "amount": 98.75,
+        "date": "2025-06-25"
+    },
+    {
+        "transactionId": "TXN076",
+        "customerId": "CUST001",
+        "amount": 178.30,
+        "date": "2025-07-01"
+    },
+    {
+        "transactionId": "TXN077",
+        "customerId": "CUST001",
+        "amount": 54.60,
+        "date": "2025-07-05"
+    },
+    {
+        "transactionId": "TXN078",
+        "customerId": "CUST001",
+        "amount": 289.45,
+        "date": "2025-07-10"
+    },
+    {
+        "transactionId": "TXN079",
+        "customerId": "CUST001",
+        "amount": 112.80,
+        "date": "2025-07-15"
+    },
+    {
+        "transactionId": "TXN080",
+        "customerId": "CUST001",
+        "amount": 76.25,
+        "date": "2025-07-20"
+    },
+    {
+        "transactionId": "TXN081",
+        "customerId": "CUST001",
+        "amount": 203.70,
+        "date": "2025-08-01"
+    },
+    {
+        "transactionId": "TXN082",
+        "customerId": "CUST001",
+        "amount": 145.90,
+        "date": "2025-08-05"
+    },
+    {
+        "transactionId": "TXN004",
+        "customerId": "CUST002",
+        "amount": 89.99,
+        "date": "2025-06-18"
+    },
+    {
+        "transactionId": "TXN005",
+        "customerId": "CUST002",
+        "amount": 156.80,
+        "date": "2025-07-05"
+    },
+    {
+        "transactionId": "TXN006",
+        "customerId": "CUST002",
+        "amount": 200.25,
+        "date": "2025-08-12"
+    },
+    {
+        "transactionId": "TXN062",
+        "customerId": "CUST002",
+        "amount": 42.80,
+        "date": "2025-05-15"
+    },
+    {
+        "transactionId": "TXN007",
+        "customerId": "CUST003",
+        "amount": 65.40,
+        "date": "2025-06-20"
+    },
+    {
+        "transactionId": "TXN008",
+        "customerId": "CUST003",
+        "amount": 110.75,
+        "date": "2025-07-08"
+    },
+    {
+        "transactionId": "TXN009",
+        "customerId": "CUST003",
+        "amount": 87.30,
+        "date": "2025-08-25"
+    },
+    {
+        "transactionId": "TXN063",
+        "customerId": "CUST003",
+        "amount": 189.60,
+        "date": "2025-05-20"
+    },
+    {
+        "transactionId": "TXN010",
+        "customerId": "CUST004",
+        "amount": 135.50,
+        "date": "2025-06-12"
+    },
+    {
+        "transactionId": "TXN011",
+        "customerId": "CUST004",
+        "amount": 95.25,
+        "date": "2025-07-19"
+    },
+    {
+        "transactionId": "TXN012",
+        "customerId": "CUST004",
+        "amount": 175.90,
+        "date": "2025-08-07"
+    },
+    {
+        "transactionId": "TXN064",
+        "customerId": "CUST004",
+        "amount": 95.40,
+        "date": "2025-05-25"
+    },
+    {
+        "transactionId": "TXN013",
+        "customerId": "CUST005",
+        "amount": 55.75,
+        "date": "2025-06-25"
+    },
+    {
+        "transactionId": "TXN014",
+        "customerId": "CUST005",
+        "amount": 120.40,
+        "date": "2025-07-14"
+    },
+    {
+        "transactionId": "TXN015",
+        "customerId": "CUST005",
+        "amount": 98.60,
+        "date": "2025-08-28"
+    },
+    {
+        "transactionId": "TXN065",
+        "customerId": "CUST005",
+        "amount": 278.30,
+        "date": "2025-05-30"
+    },
+    {
+        "transactionId": "TXN016",
+        "customerId": "CUST006",
+        "amount": 250.00,
+        "date": "2025-06-30"
+    },
+    {
+        "transactionId": "TXN017",
+        "customerId": "CUST006",
+        "amount": 180.75,
+        "date": "2025-07-16"
+    },
+    {
+        "transactionId": "TXN018",
+        "customerId": "CUST006",
+        "amount": 95.80,
+        "date": "2025-08-20"
+    },
+    {
+        "transactionId": "TXN066",
+        "customerId": "CUST006",
+        "amount": 63.50,
+        "date": "2025-04-05"
+    },
+    {
+        "transactionId": "TXN019",
+        "customerId": "CUST007",
+        "amount": 75.25,
+        "date": "2025-06-08"
+    },
+    {
+        "transactionId": "TXN020",
+        "customerId": "CUST007",
+        "amount": 145.90,
+        "date": "2025-07-23"
+    },
+    {
+        "transactionId": "TXN021",
+        "customerId": "CUST007",
+        "amount": 67.50,
+        "date": "2025-08-15"
+    },
+    {
+        "transactionId": "TXN067",
+        "customerId": "CUST007",
+        "amount": 155.90,
+        "date": "2025-04-10"
+    },
+    {
+        "transactionId": "TXN022",
+        "customerId": "CUST008",
+        "amount": 105.30,
+        "date": "2025-06-14"
+    },
+    {
+        "transactionId": "TXN023",
+        "customerId": "CUST008",
+        "amount": 220.45,
+        "date": "2025-07-27"
+    },
+    {
+        "transactionId": "TXN024",
+        "customerId": "CUST008",
+        "amount": 85.70,
+        "date": "2025-08-09"
+    },
+    {
+        "transactionId": "TXN068",
+        "customerId": "CUST008",
+        "amount": 87.75,
+        "date": "2025-04-15"
+    },
+    {
+        "transactionId": "TXN025",
+        "customerId": "CUST009",
+        "amount": 60.90,
+        "date": "2025-06-21"
+    },
+    {
+        "transactionId": "TXN026",
+        "customerId": "CUST009",
+        "amount": 165.25,
+        "date": "2025-07-11"
+    },
+    {
+        "transactionId": "TXN027",
+        "customerId": "CUST009",
+        "amount": 92.40,
+        "date": "2025-08-24"
+    },
+    {
+        "transactionId": "TXN069",
+        "customerId": "CUST009",
+        "amount": 205.40,
+        "date": "2025-04-20"
+    },
+    {
+        "transactionId": "TXN028",
+        "customerId": "CUST010",
+        "amount": 275.80,
+        "date": "2025-06-17"
+    },
+    {
+        "transactionId": "TXN029",
+        "customerId": "CUST010",
+        "amount": 125.60,
+        "date": "2025-07-30"
+    },
+    {
+        "transactionId": "TXN030",
+        "customerId": "CUST010",
+        "amount": 78.90,
+        "date": "2025-08-13"
+    },
+    {
+        "transactionId": "TXN070",
+        "customerId": "CUST010",
+        "amount": 74.85,
+        "date": "2025-04-25"
+    }
+]
